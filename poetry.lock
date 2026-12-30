@@ -1252,14 +1252,14 @@ windows-terminal = ["colorama (>=0.4.6)"]
 
 [[package]]
 name = "pygobject"
-version = "3.50.2"
+version = "3.58.2"
 description = "Python bindings for GObject Introspection"
 optional = false
-python-versions = "<4.0,>=3.9"
+python-versions = ">=3.10"
 groups = ["main"]
 markers = "sys_platform == \"linux\""
 files = [
-    {file = "pygobject-3.50.2.tar.gz", hash = "sha256:ece6b860aab77cb649fdfc6e88d8a83765e7a62f7ffd39a628d6e2a0d397a7ff"},
+    {file = "pygobject-3.58.2.tar.gz", hash = "sha256:8247a76cf09b259e604d2d57320aecd5f4e904c20ce85604030f8678e3ea49e9"},
 ]
 
 [package.dependencies]
@@ -1573,4 +1573,4 @@ type = ["pytest-mypy (>=1.0.1) ; platform_python_implementation != \"PyPy\""]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.10,<4.0"
-content-hash = "a49a51cf6472c3e4fd60e0673edf29098b0d33505131fce948ca205a56eb03b0"
+content-hash = "8d686fc9884a56309d376294d6436c14f9214a5eca7b2300a3d4c2c7861efa02"
